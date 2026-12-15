@@ -1,0 +1,32 @@
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+dev.log
+dev-error.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+credentials.json
+secrets.json
+service-account*.json
+
+# Local tooling and editor state
+.vercel/
+.netlify/
+.vscode/
+.idea/
+*.log
+!.npmrc
